@@ -65,22 +65,26 @@ export function HeroHeader({
           : undefined
       }
     >
-      <div className="mx-auto flex h-[74px] w-full max-w-full items-center justify-between px-5 md:h-[82px] md:px-8">
-        <SmoothScrollLink href="#home" aria-label="AgroTrust home">
+      <div className="mx-auto flex h-[74px] w-full max-w-full items-center justify-between px-4 sm:px-5 md:h-[82px] md:px-8">
+        <SmoothScrollLink
+          href="#home"
+          aria-label="AgroTrust home"
+          className="shrink-0"
+        >
           <Image
             src="/agrotrust_logo.svg"
             alt="AgroTrust"
             width={197}
             height={40}
-            className="h-10 w-auto object-contain md:h-12"
+            className="h-8 w-auto object-contain min-[390px]:h-9 sm:h-10 md:h-12"
             priority
           />
         </SmoothScrollLink>
 
-        <div className="flex items-center gap-2 sm:gap-3">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <a
             href="https://ag-admin-panel.vercel.app"
-            className="inline-flex h-10 items-center justify-center rounded-[7px] border border-white/35 bg-white/[0.09] px-3.5 text-[13px] font-medium tracking-[0.02em] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_8px_20px_rgba(0,15,35,0.12)] backdrop-blur-md transition-all duration-300 hover:border-white/55 hover:bg-white/[0.16] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.24),0_10px_24px_rgba(0,15,35,0.18)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/70 sm:px-4 sm:text-sm"
+            className="inline-flex h-9 items-center justify-center rounded-[7px] border border-white/35 bg-white/[0.09] px-3 text-[12px] font-medium tracking-[0.02em] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_8px_20px_rgba(0,15,35,0.12)] backdrop-blur-md transition-all duration-300 hover:border-white/55 hover:bg-white/[0.16] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.24),0_10px_24px_rgba(0,15,35,0.18)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/70 sm:h-10 sm:px-4 sm:text-[13px] md:text-sm"
           >
             Login
           </a>
@@ -89,7 +93,7 @@ export function HeroHeader({
             href={languageHref}
             locale={nextLocale}
             aria-label={switcher("goTo", { language: nextLanguageLabel })}
-            className="text-xl font-normal text-neutral transition hover:text-neutral/80"
+            className="text-lg font-normal text-neutral transition hover:text-neutral/80 sm:text-xl"
           >
             {currentLanguageCode}
           </Link>
@@ -100,7 +104,7 @@ export function HeroHeader({
               isMenuOpen ? switcher("closeMenu") : switcher("openMenu")
             }
             onClick={onToggleMenu}
-            className={`inline-flex h-10 w-10 items-center justify-center rounded-[7px] border text-neutral transition ${
+            className={`inline-flex h-9 w-9 items-center justify-center rounded-[7px] border text-neutral transition sm:h-10 sm:w-10 ${
               showGlass
                 ? "border-neutral/42 bg-neutral/[0.08] hover:bg-neutral/[0.14]"
                 : "border-neutral/55 hover:bg-neutral/10"

@@ -85,6 +85,12 @@ export function CompaniesCarousel() {
         alt: t("depositosAlt"),
         width: 240,
         height: 240,
+        // El sello circular de DISA lleva la marca en el texto del anillo. A la
+        // altura unificada de la fila (40px) ese texto cae a 2-3px y no se lee
+        // de ninguna forma, asi que este logo sube hasta la altura del item
+        // (80px en movil, 96px en escritorio). El resto de la fila conserva la
+        // escala uniforme de h-8 / sm:h-9 / md:h-10.
+        imageClassName: "h-20 sm:h-24 md:h-24",
       },
       {
         name: "Triangulo de Mocoties",

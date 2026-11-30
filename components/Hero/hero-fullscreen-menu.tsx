@@ -61,35 +61,38 @@ export function HeroFullscreenMenu({
     () => [
       {
         imageSrc: "/images/latestNews/latestNews-01.png",
-        imageLink: "https://thecostaricanews.com/venezuela-grows-the-best-coffee-in-the-world-according-to-international-experts/",
+        imageLink:
+          "https://thecostaricanews.com/venezuela-grows-the-best-coffee-in-the-world-according-to-international-experts/",
         imageAlt: menu("news1Alt"),
         title: menu("news1Title"),
       },
       {
         imageSrc: "/images/latestNews/latestNews-02.png",
-        imageLink: 'https://www.cafeimports.com/europe/venezuela',
+        imageLink: "https://www.cafeimports.com/europe/venezuela",
         imageAlt: menu("news2Alt"),
         title: menu("news2Title"),
       },
       {
         imageSrc: "/images/latestNews/latestNews-03.png",
-        imageLink: "https://www.linkedin.com/pulse/importance-fine-aroma-cacao-global-market-case-venezuelan-0kmxe/",
+        imageLink:
+          "https://www.linkedin.com/pulse/importance-fine-aroma-cacao-global-market-case-venezuelan-0kmxe/",
         imageAlt: menu("news3Alt"),
         title: menu("news3Title"),
       },
       {
         imageSrc: "/images/latestNews/latestNews-04.png",
-        imageLink: "https://www.foxnews.com/world/venezuela-produces-some-of-the-worlds-best-chocolate-but-profiting-from-it-is-another-story",
+        imageLink:
+          "https://www.foxnews.com/world/venezuela-produces-some-of-the-worlds-best-chocolate-but-profiting-from-it-is-another-story",
         imageAlt: menu("news4Alt"),
         title: menu("news4Title"),
       },
     ],
-    [menu]
+    [menu],
   );
 
   const newsSlides = useMemo(
     () => [newsItems.slice(0, 2), newsItems.slice(2, 4)],
-    [newsItems]
+    [newsItems],
   );
 
   return (
@@ -119,7 +122,11 @@ export function HeroFullscreenMenu({
           }`}
         >
           <header className="flex items-start justify-between">
-            <SmoothScrollLink href="#home" aria-label="AgroTrust home" onClick={onClose}>
+            <SmoothScrollLink
+              href="#home"
+              aria-label="AgroTrust home"
+              onClick={onClose}
+            >
               <Image
                 src="/agrotrust_logo.svg"
                 alt="AgroTrust"
@@ -187,14 +194,21 @@ export function HeroFullscreenMenu({
                     )}
                   </li>
                 ))}
+                <li className="pt-1 sm:hidden">
+                  <a
+                    href="https://ag-admin-panel.vercel.app"
+                    onClick={onClose}
+                    className="inline-flex h-10 items-center justify-center rounded-[7px] border border-white/35 bg-white/[0.09] px-5 text-sm font-medium tracking-[0.02em] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.18),0_8px_20px_rgba(0,15,35,0.12)] backdrop-blur-md transition-all duration-300 hover:border-white/55 hover:bg-white/[0.16] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/70"
+                  >
+                    Login
+                  </a>
+                </li>
               </ul>
             </nav>
 
             <section
               className={`transition-all duration-[520ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
-                isOpen
-                  ? "translate-x-0 opacity-100"
-                  : "translate-x-3 opacity-0"
+                isOpen ? "translate-x-0 opacity-100" : "translate-x-3 opacity-0"
               }`}
             >
               <h2 className="text-[20px] leading-none font-bold text-neutral sm:text-[24px]">
@@ -207,7 +221,10 @@ export function HeroFullscreenMenu({
                   style={{ transform: `translateX(-${newsPageIndex * 100}%)` }}
                 >
                   {newsSlides.map((slide, slideIndex) => (
-                    <div key={`slide-${slideIndex}`} className="w-full shrink-0">
+                    <div
+                      key={`slide-${slideIndex}`}
+                      className="w-full shrink-0"
+                    >
                       <div className="grid grid-cols-2 gap-3 sm:gap-4">
                         {slide.map((item) => (
                           <HeroNewsCard

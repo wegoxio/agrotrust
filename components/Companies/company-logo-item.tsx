@@ -18,7 +18,10 @@ type CompanyLogoItemProps = {
 };
 
 export function CompanyLogoItem({ logo, showDivider }: CompanyLogoItemProps) {
-  const baseClass = `inline-flex shrink-0 items-center justify-center px-5 sm:px-7 md:px-10 ${
+  // El item tiene altura fija para que los separadores verticales (border-r)
+  // midan lo mismo en toda la banda aunque un logo ocupe mas alto que otro
+  // (el sello circular de DISA). El logo se centra dentro del item.
+  const baseClass = `inline-flex h-20 shrink-0 items-center justify-center px-5 sm:h-24 sm:px-7 md:h-24 md:px-10 ${
     showDivider ? "border-r border-[#A9B3BD]" : ""
   }`;
 

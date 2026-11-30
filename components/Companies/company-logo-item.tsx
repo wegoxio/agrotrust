@@ -28,7 +28,7 @@ export function CompanyLogoItem({ logo, showDivider }: CompanyLogoItemProps) {
       alt={logo.alt}
       width={logo.width}
       height={logo.height}
-      className={`h-auto w-auto object-contain ${logo.imageClassName ?? ""}`}
+      className={`h-8 w-auto object-contain sm:h-9 md:h-10 ${logo.imageClassName ?? ""}`}
     />
   );
 

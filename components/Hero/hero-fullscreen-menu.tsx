@@ -123,9 +123,9 @@ export function HeroFullscreenMenu({
               <Image
                 src="/agrotrust_logo.svg"
                 alt="AgroTrust"
-                width={217}
-                height={38}
-                className="mt-1 h-7 w-auto md:h-10"
+                width={197}
+                height={40}
+                className="mt-1 h-9 w-auto object-contain md:h-11"
                 priority
               />
             </SmoothScrollLink>

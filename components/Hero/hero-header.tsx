@@ -70,9 +70,9 @@ export function HeroHeader({
           <Image
             src="/agrotrust_logo.svg"
             alt="AgroTrust"
-            width={217}
-            height={48}
-            className="h-8 w-auto md:h-10"
+            width={197}
+            height={40}
+            className="h-10 w-auto object-contain md:h-12"
             priority
           />
         </SmoothScrollLink>

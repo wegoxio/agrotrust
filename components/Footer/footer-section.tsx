@@ -93,9 +93,9 @@ export async function FooterSection() {
               <Image
                 src="/agrotrust_logo.svg"
                 alt="AgroTrust"
-                width={217}
-                height={48}
-                className="h-9 w-auto md:h-11"
+                width={197}
+                height={40}
+                className="h-11 w-auto object-contain md:h-12"
               />
             </SmoothScrollLink>
 
